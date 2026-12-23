@@ -1,0 +1,679 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi mejor casualidad de 2026 ❤️</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+ background:#17131d;
+ color:#f8eee9;
+ font-family:Georgia,serif;
+ line-height:1.85;
+ overflow-x:hidden;
+}
+.hero{
+ min-height:100vh;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:30px;
+ background:
+ radial-gradient(ellipse at 50% 30%,#65414d 0%,transparent 55%),
+ linear-gradient(145deg,#17131d,#281b29,#17131d);
+ position:relative;
+ overflow:hidden;
+}
+.stars{
+ position:absolute;inset:0;pointer-events:none;
+ background-image:
+ radial-gradient(2px 2px at 20% 30%,#f6dfbd 50%,transparent),
+ radial-gradient(2px 2px at 70% 20%,#fff 50%,transparent),
+ radial-gradient(1px 1px at 40% 75%,#f6dfbd 50%,transparent),
+ radial-gradient(2px 2px at 85% 65%,#fff 50%,transparent),
+ radial-gradient(1px 1px at 15% 80%,#fff 50%,transparent);
+ background-size:250px 230px;
+ opacity:.55;
+}
+.hero-content{position:relative;max-width:850px;z-index:2}
+.eyebrow{
+ letter-spacing:5px;text-transform:uppercase;
+ color:#d5ad91;font:12px Arial,sans-serif;
+}
+h1{
+ font-size:clamp(43px,8vw,82px);
+ line-height:1.12;font-weight:normal;
+ color:#fff2e9;margin:30px 0;
+}
+.hero p{font-size:19px;color:#dfc9c1;max-width:650px;margin:auto}
+.heart{font-size:30px;color:#d9a18f;margin:25px}
+.btn{
+ display:inline-block;margin-top:35px;
+ background:#a96f72;color:white;
+ border:1px solid #d6a19a;border-radius:35px;
+ padding:15px 28px;text-decoration:none;
+ font:13px Arial,sans-serif;letter-spacing:1px;
+ cursor:pointer;transition:.3s;
+}
+.btn:hover{background:#c48b87;transform:translateY(-3px)}
+main{max-width:900px;margin:auto;padding:55px 22px 90px}
+section{margin:85px 0}
+.section-head{text-align:center;margin-bottom:35px}
+.section-head span{
+ color:#d4a88f;font:11px Arial,sans-serif;
+ letter-spacing:4px;text-transform:uppercase;
+}
+h2{
+ font-size:clamp(30px,5vw,43px);
+ color:#e7c2ae;font-weight:normal;
+ line-height:1.25;margin-top:12px;
+}
+.card{
+ background:#241e29;border:1px solid #51404b;
+ border-radius:12px;padding:clamp(25px,5vw,45px);
+ box-shadow:0 15px 40px #0002;
+}
+.card p{font-size:17px;color:#e8dcd8;margin-bottom:20px}
+.card p:last-child{margin-bottom:0}
+.highlight{
+ color:#e9b9a8;font-style:italic;
+}
+.timeline{border-left:1px solid #a87c76;margin-left:12px;padding-left:28px}
+.moment{margin:30px 0;position:relative}
+.moment:before{
+ content:"";position:absolute;left:-34px;top:11px;
+ width:11px;height:11px;background:#d7a38e;
+ border-radius:50%;box-shadow:0 0 12px #d7a38e;
+}
+.moment h3{color:#e7bba7;font-size:23px;font-weight:normal}
+.moment p{color:#e2d4d0;margin-top:8px}
+.family{
+ display:grid;grid-template-columns:repeat(2,1fr);gap:18px;
+}
+.family-card{
+ background:#241e29;border:1px solid #51404b;
+ padding:25px;border-radius:10px;
+}
+.family-card h3{color:#e8bba6;font-size:22px;font-weight:normal;margin-bottom:10px}
+.family-card p{color:#dfd2ce;font-size:15px}
+.wide{grid-column:1/-1}
+.quote{
+ text-align:center;font-style:italic;
+ font-size:clamp(21px,4vw,29px);
+ color:#e7bba7;padding:35px 15px;
+}
+.final-section{
+ text-align:center;
+ background:linear-gradient(140deg,#49313d,#28202b);
+ padding:55px 25px;border:1px solid #76515a;
+ border-radius:15px;
+}
+.final-section p{max-width:650px;margin:20px auto;color:#e8d9d4;font-size:17px}
+.envelope-area{text-align:center;padding:35px 15px}
+.envelope{
+ width:190px;height:130px;margin:35px auto;
+ position:relative;cursor:pointer;
+ background:#c18c7c;border-radius:5px;
+ box-shadow:0 12px 30px #0005;
+ transition:.4s;
+}
+.envelope:before{
+ content:"";position:absolute;top:0;left:0;
+ border-left:95px solid transparent;
+ border-right:95px solid transparent;
+ border-top:75px solid #d9aa94;
+ z-index:2;
+}
+.envelope:after{
+ content:"♡";position:absolute;top:54px;left:76px;
+ color:#fff1e9;font-size:37px;z-index:3;
+}
+.envelope:hover{transform:translateY(-7px) scale(1.04)}
+.envelope.open{transform:scale(.9);opacity:.5}
+.letter{
+ display:none;max-width:700px;margin:25px auto;
+ padding:35px;background:#f8eee4;color:#49383a;
+ border-radius:10px;text-align:left;
+ animation:appear .8s ease;
+}
+.letter.show{display:block}
+.letter h2{color:#95666a;text-align:center;margin-bottom:25px}
+.letter p{margin-bottom:18px;font-size:17px}
+.letter .signature{text-align:center;font-style:italic;font-size:22px;color:#95666a;margin-top:30px}
+footer{text-align:center;padding:35px;color:#9c858c;font:11px Arial,sans-serif;letter-spacing:2px}
+.fade{opacity:0;transform:translateY(25px);transition:.8s}
+.fade.visible{opacity:1;transform:none}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+@media(max-width:650px){
+ .family{grid-template-columns:1fr}
+ .wide{grid-column:auto}
+ .hero p{font-size:16px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<div class="stars"></div>
+<div class="hero-content">
+<div class="eyebrow">31 de diciembre de 2026 · 00:00</div>
+<div class="heart">✦ ♡ ✦</div>
+<h1>Mi mejor casualidad de 2026</h1>
+<p>
+Antes de empezar un nuevo año, hay algo que necesito
+contarte. Algo que llevo dentro y que quiero que puedas
+leer con calma, porque habla de ti, de mí y de nosotros.
+</p>
+<a class="btn" href="#historia">Descubre nuestra historia</a>
+<div class="heart">♡</div>
+</div>
+</header>
+
+<main>
+
+<section id="historia" class="fade">
+<div class="section-head">
+<span>Para empezar</span>
+<h2>Mi Laura, antes de que empiece 2027...</h2>
+</div>
+<div class="card">
+<p>
+No quería terminar este año sin dedicarte algo especial.
+No quería mandarte simplemente un mensaje de feliz año
+y quedarme tan tranquilo, porque siento que después
+de todo lo que hemos vivido estos meses te mereces
+muchísimo más que unas cuantas palabras.
+</p>
+<p>
+Quería preparar algo que pudieras guardar, volver a leer
+y recordar siempre. Algo que te recuerde lo importante
+que eres para mí y lo agradecido que estoy de que
+nuestros caminos se cruzaran.
+</p>
+<p>
+Si alguien me hubiera dicho al empezar 2026 que terminaría
+el año tan enamorado de una persona como lo estoy de ti,
+probablemente no me lo habría imaginado.
+</p>
+<p>
+Pero aquí estamos. Tú y yo. Y, sinceramente, no se me
+ocurre una manera más bonita de terminar este año.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>Quiero hablar de tu año</span>
+<h2>Sé que no fue un año fácil para ti</h2>
+</div>
+<div class="card">
+<p>
+Antes de hablar de nosotros, quiero hablar de ti.
+Porque sé que 2026 fue un año que te puso delante
+de situaciones que nadie debería tener que vivir.
+Sé que hubo momentos en los que lo pasaste realmente
+mal, en los que lloraste, en los que te costaba encontrar
+la tranquilidad y en los que seguramente sentías que
+todo se te hacía demasiado grande.
+</p>
+<p>
+Sé que hubo una etapa en la que alguien que debería
+haberte querido y respetado no lo hizo. Te hicieron daño,
+te hicieron pasar por situaciones que nunca mereciste
+y eso dejó una huella en ti. No quiero que nunca pienses
+que aquello fue culpa tuya, porque no lo fue.
+Merecías respeto, cariño, tranquilidad y que te trataran
+como la persona tan valiosa que eres.
+</p>
+<p>
+También sé que lo de tu garganta fue especialmente duro.
+Los abscesos, el dolor, las visitas médicas, tener que
+estar ingresada y pasar por el hospital... Todo eso
+supuso un desgaste enorme. No fue solamente una mala
+racha: fue tener que afrontar problemas de salud
+mientras ya estabas cargando con muchas otras cosas.
+</p>
+<p>
+Me imagino lo agotador que tuvo que ser vivir con esa
+incertidumbre, tener que pasar por tratamientos,
+preocuparte por tu salud y ver cómo los días se
+complicaban cuando lo único que necesitabas era
+poder estar tranquila.
+</p>
+<p>
+Y sé que tu familia también lo pasó mal. Porque cuando
+unos padres ven a su hija sufrir, cuando la ven llorar,
+cuando tienen que verla pasar por momentos tan difíciles
+o estar pendiente de su salud, también sufren muchísimo.
+No me olvido de eso. Sé que para ellos tampoco fue
+un año sencillo.
+</p>
+<p>
+Además, estaba el instituto, las preocupaciones por
+los estudios, el miedo a no conseguir sacar el curso
+y todas esas veces en las que quizá ni tú misma
+confiabas en que las cosas pudieran mejorar.
+</p>
+<p>
+Pero, Laura, quiero que te quedes con algo:
+<span class="highlight">todo eso forma parte de lo que has vivido,
+pero no define quién eres.</span>
+</p>
+<p>
+Yo no veo solamente las dificultades que has tenido.
+Veo a una chica que ha seguido adelante, que ha ido
+recuperando poco a poco su ilusión, que ha trabajado
+en sí misma y que ha conseguido avanzar incluso
+cuando las cosas no eran fáciles.
+</p>
+<p>
+Estoy tremendamente orgulloso de ti. Y no porque
+tengas que demostrarle nada a nadie, sino porque
+sé lo que te ha costado llegar hasta aquí.
+Ojalá puedas reconocer todo lo que has conseguido
+y sentirte tan orgullosa de ti como lo estoy yo.
+</p>
+<p>
+Y recuerda algo: no tienes que poder con todo siempre.
+También puedes descansar, tener días malos, pedir ayuda
+y dejar que las personas que te quieren te acompañen.
+No tienes que demostrar tu fortaleza a cada momento.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>Y entonces llegó septiembre</span>
+<h2>Cuando nuestros caminos se cruzaron</h2>
+</div>
+<div class="card">
+<div class="timeline">
+<div class="moment">
+<h3>Septiembre · El comienzo</h3>
+<p>
+Llegó septiembre y empezamos a hablar cada vez más.
+Poco a poco fuimos conociéndonos, compartiendo
+conversaciones y descubriendo cosas el uno del otro.
+Yo no sabía todo lo que terminaríamos siendo,
+pero sí tenía ganas de conocerte de verdad.
+</p>
+</div>
+<div class="moment">
+<h3>Aprender a respetar tus tiempos</h3>
+<p>
+Al principio no querías una relación. Y lo entendía.
+Después de lo que habías vivido, era normal que
+tuvieras miedo, dudas o que no quisieras volver
+a abrir esa puerta tan pronto.
+No quería que sintieras presión ni que tuvieras
+que hacer algo para lo que no estabas preparada.
+</p>
+<p>
+Por eso decidí conocerte, tener paciencia y ser yo mismo.
+Quería que pudieras conocer mi manera de quererte
+a través de mis actos, no de promesas bonitas.
+Quería que pudieras sentirte cómoda siendo tú,
+con tus tiempos, tus dudas y tu forma de vivir las cosas.
+</p>
+</div>
+<div class="moment">
+<h3>22 de octubre · Nuestro comienzo</h3>
+<p>
+Y llegó ese 22 de octubre que siempre voy a recordar.
+Ese día empezamos a ser novios y nuestra historia
+comenzó de una manera todavía más especial.
+No sabes lo feliz que me hace recordar que,
+después de todo, decidimos darnos esta oportunidad.
+</p>
+<p>
+Desde entonces he descubierto todavía más lo mucho
+que te quiero y las ganas que tengo de seguir
+construyendo algo bonito contigo.
+</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>También quiero contarte algo</span>
+<h2>Tú también estuviste para mí</h2>
+</div>
+<div class="card">
+<p>
+No quiero que esta carta hable solamente de lo que
+yo he podido hacer por ti. Porque tú también has
+hecho muchísimo por mí.
+</p>
+<p>
+Este año tampoco fue sencillo para mí. La pérdida
+de mi abuelo fue un momento muy duro y hubo días
+en los que también necesité apoyo, tranquilidad
+y tener a alguien cerca.
+</p>
+<p>
+Y tú estuviste ahí. Quizá no siempre sepas hasta qué
+punto significó para mí tenerte, hablar contigo,
+contarte cómo me sentía o simplemente saber que
+podía contar contigo.
+</p>
+<p>
+Llegaste a mi vida en un momento en el que yo tampoco
+tenía todas las cosas fáciles, y estos últimos meses
+han sido muchísimo más bonitos gracias a ti.
+Has sido un apoyo enorme y me has dado momentos
+que voy a guardar con muchísimo cariño.
+</p>
+<p>
+Me has hecho reír, ilusionarme, sentirme querido
+y tener ganas de que llegue el día siguiente para
+seguir compartiendo cosas contigo.
+</p>
+<p>
+Por eso quiero que sepas que no eres solamente
+mi novia. Eres una persona que se ha convertido
+en una parte importantísima de mi vida.
+Estoy súper enamorado de ti, Laura.
+Y cada día que pasa tengo más ganas de demostrarte
+lo mucho que significas para mí.
+</p>
+</div>
+<div class="quote">
+"Mi parte favorita de estos últimos meses ha sido
+poder compartirlos contigo."
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>Una parte importante de nuestra historia</span>
+<h2>Gracias también a tu familia</h2>
+</div>
+<div class="card">
+<p>
+Hay algo que tampoco quiero dejar fuera de esta carta:
+tu familia.
+</p>
+<p>
+Estoy muy agradecido por cómo me habéis recibido,
+por cómo me tratáis y por todas las veces que me
+habéis hecho sentir cómodo en vuestra casa.
+De verdad, me tratáis de diez.
+</p>
+<p>
+Gracias a tu papi, a tu mami, a tu hermana,
+a tu abuela y a tu abuelo. Cada uno, a su manera,
+ha conseguido que me sienta bienvenido y que
+no me vea como alguien de fuera, sino como
+una persona más con la que compartir momentos.
+</p>
+<p>
+Sé que después de todo lo que habéis vivido como
+familia, después de ver a Laura pasarlo tan mal,
+de preocuparos por ella y de verla afrontar tantos
+problemas, abrir las puertas de vuestra casa y
+de vuestra confianza a alguien nuevo también
+puede significar mucho.
+</p>
+<p>
+Por eso lo valoro todavía más. No doy por hecho
+ningún gesto, ninguna invitación, ninguna muestra
+de cariño ni ninguna vez que os preocupáis por mí.
+Me doy cuenta de todo y os lo agradezco de corazón.
+</p>
+<p>
+Me hace muy feliz poder compartir ratos con vosotros,
+reírme, conversar y sentir que puedo ser yo mismo.
+Ojalá sigamos creando muchísimos recuerdos juntos.
+</p>
+<p>
+Gracias por hacerme sentir parte de vuestra familia.
+Es algo que significa muchísimo para mí y que
+siempre voy a valorar.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>Estoy orgulloso de ti</span>
+<h2>También por todo lo que has conseguido</h2>
+</div>
+<div class="card">
+<p>
+Y antes de despedir este año, quiero felicitarte
+por algo que también me hace mucha ilusión:
+tu primer trimestre.
+</p>
+<p>
+Sé que los estudios te preocupaban, que al principio
+había dudas y que quizá no tenías claro cómo
+terminaría todo. Pero has trabajado, has seguido
+intentándolo y has demostrado que eres capaz
+de sacar adelante tus objetivos.
+</p>
+<p>
+Me siento muy orgulloso de ti por ese trimestre,
+por tu esfuerzo y por las ganas de mejorar.
+Quiero que sepas que una nota no determina
+lo que vales ni todo lo que puedes conseguir.
+Lo importante es que sigas creyendo en ti,
+que aprendas y que no te rindas por un mal día.
+</p>
+<p>
+Ojalá 2027 venga cargado de alegrías, buenas notas,
+nuevos retos y muchas razones para sentirte orgullosa
+de ti misma. Yo voy a estar encantado de verte
+conseguir cada una de tus metas.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>Lo que deseo para nosotros</span>
+<h2>Vamos a por un año completo</h2>
+</div>
+<div class="card">
+<p>
+Quiero que 2027 sea un año bonito para ti.
+Un año de enero a diciembre en el que puedas
+disfrutar, crecer, conocer sitios nuevos, cumplir
+objetivos y recuperar todavía más esa tranquilidad
+y esa ilusión que mereces.
+</p>
+<p>
+Quiero que tengamos días increíbles, pero también
+que sepamos acompañarnos cuando las cosas no salgan
+como esperábamos. Que podamos hablar de todo,
+escucharnos, comprendernos y aprender juntos.
+</p>
+<p>
+Quiero viajes contigo, paseos sin planear,
+tardes que se hagan cortas, conversaciones eternas,
+risas por tonterías, fotografías, celebraciones,
+planes improvisados y recuerdos que algún día
+nos hagan sonreír al recordarlos.
+</p>
+<p>
+Y si pienso todavía más allá, quiero una vida contigo.
+No me da miedo decirlo. Me hace ilusión imaginar
+un futuro en el que podamos construir nuestro hogar,
+cumplir nuestros sueños, formar una familia algún día
+y seguir eligiéndonos con el paso de los años.
+</p>
+<p>
+Quiero que algún día miremos atrás y recordemos
+aquel septiembre, aquel 22 de octubre y este primer
+Año Nuevo juntos. Que podamos pensar en todo lo
+que hemos vivido y en todo lo que todavía nos queda.
+</p>
+<p>
+No sé exactamente qué nos traerá la vida,
+pero sí sé que tengo muchas ganas de descubrirlo
+contigo. Quiero construirlo poco a poco,
+con cariño, respeto, paciencia y muchísima ilusión.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<div class="final-section">
+<div class="heart">♡ ✦ ♡</div>
+<h2>Si tuviera que resumir mi 2026...</h2>
+<p>
+Diría que fue un año con momentos difíciles,
+con cambios, con aprendizajes y con una pérdida
+que siempre llevaré conmigo.
+</p>
+<p>
+Pero también diría que fue el año en el que
+apareciste tú. El año en el que conocí a una
+persona increíble, en el que empezamos nuestra
+historia y en el que descubrí lo bonito que puede
+ser compartir la vida con alguien a quien quieres
+de verdad.
+</p>
+<p>
+No cambiaría la oportunidad de haberte conocido
+por nada. Gracias por llegar, por confiar,
+por quedarte y por hacerme tan feliz.
+</p>
+<p>
+Te quiero muchísimo, Laura. Estoy enamorado de ti
+y tengo unas ganas enormes de todo lo que nos espera.
+</p>
+</div>
+</section>
+
+<section class="fade">
+<div class="section-head">
+<span>Una última sorpresa</span>
+<h2>He guardado algo para ti...</h2>
+<p style="color:#cdbab5;margin-top:12px">
+Pulsa el sobre. Esta última carta es solo para ti.
+</p>
+</div>
+
+<div class="envelope-area">
+<div class="envelope" id="envelope" role="button"
+tabindex="0" aria-label="Abrir la última carta"></div>
+
+<button class="btn" id="openLetter">Abrir mi última carta</button>
+
+<div class="letter" id="letter">
+<h2>Para ti, mi amor ❤️</h2>
+
+<p>
+Si has llegado hasta aquí, quiero que sepas que
+cada palabra de esta página está escrita pensando
+en ti y en lo muchísimo que te quiero.
+</p>
+
+<p>
+Gracias por haber formado parte de mi 2026.
+Gracias por cada conversación, cada sonrisa,
+cada abrazo, cada momento y cada vez que
+me has hecho sentir que tengo a alguien especial
+a mi lado.
+</p>
+
+<p>
+Quiero que entres en 2027 sabiendo que eres
+una persona maravillosa, que mereces cosas bonitas
+y que estoy muy orgulloso de ti.
+No tienes que ser perfecta, no tienes que poder
+con todo y no tienes que esconder tus días malos.
+Quiero quererte también en esos días.
+</p>
+
+<p>
+Quiero seguir conociéndote, cuidando lo nuestro,
+aprendiendo de ti y construyendo una relación
+en la que los dos podamos sentirnos queridos,
+respetados y tranquilos.
+</p>
+
+<p>
+Ojalá este sea el primero de muchísimos años
+en los que podamos felicitarnos juntos.
+Ojalá podamos celebrar nuestros logros,
+superar nuestras dificultades y cumplir todos
+esos sueños que hoy imaginamos.
+</p>
+
+<p>
+Y cuando pasen los años, quiero seguir mirándote
+y sentir la misma ilusión que siento ahora.
+Quiero que sigamos siendo nosotros, con nuestras
+bromas, nuestras tonterías, nuestros planes
+y nuestra manera tan nuestra de querernos.
+</p>
+
+<p>
+Feliz 2027, mi amor. Gracias por ser tú,
+por llegar a mi vida y por hacer que este final
+de año sea uno de los más especiales que recuerdo.
+</p>
+
+<p class="signature">
+Te quiero hoy, mañana y en todos los años
+que tengamos la suerte de compartir. ❤️
+</p>
+</div>
+</div>
+</section>
+
+</main>
+
+<footer>
+NUESTRO PRIMER AÑO NUEVO · 2027 · HECHO CON TODO MI CARIÑO
+</footer>
+
+<script>
+const letter = document.getElementById("letter");
+const button = document.getElementById("openLetter");
+const envelope = document.getElementById("envelope");
+
+function openLetter() {
+    letter.classList.toggle("show");
+    envelope.classList.toggle("open");
+    button.textContent = letter.classList.contains("show")
+        ? "Cerrar la carta"
+        : "Abrir mi última carta";
+}
+
+button.addEventListener("click", openLetter);
+envelope.addEventListener("click", openLetter);
+envelope.addEventListener("keydown", function(event) {
+    if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openLetter();
+    }
+});
+
+const observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {threshold: 0.1});
+
+document.querySelectorAll(".fade").forEach(function(section) {
+    observer.observe(section);
+});
+</script>
+
+</body>
+</html>
